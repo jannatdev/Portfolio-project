@@ -40,6 +40,11 @@
     max-width: 640px;
     width: 100%;
   }
+
+  /* Skills: 2 columns on tablet */
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* ---- Mobile (768px and below) ---- */
@@ -127,5 +132,9 @@
 
   .interest-card {
     min-width: 100%;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
   }
 }
