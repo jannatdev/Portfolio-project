@@ -562,3 +562,129 @@ img {
   background-color: #FF8A3D;
   flex-shrink: 0;
 }
+
+/* ==========================================
+   CONTACT
+   ========================================== */
+.contact {
+  background-color: #FFFFFF;
+  padding: 80px 0;
+}
+
+.contact-inner {
+  
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* Left column: form */
+.contact-form-box {
+  flex: 1.2;
+  background-color: #FFF9F3;
+  border: 1px solid #FFE4CE;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 20px 40px rgba(17, 24, 39, 0.08);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 15px;
+  color: #111827;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  padding: 13px 16px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #9CA3AF;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #FF8A3D;
+  box-shadow: 0 0 0 4px rgba(255, 138, 61, 0.15);
+}
+
+.form-submit {
+  width: 100%;
+  border: none;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* Right column: contact info */
+.contact-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background-color: #FFF9F3;
+  border: 1px solid #FFE4CE;
+  border-radius: 14px;
+  padding: 20px 22px;
+  transition: all 0.3s ease;
+}
+
+.contact-info-item:hover {
+  border-color: #FF8A3D;
+  transform: translateX(8px);
+  box-shadow: 0 12px 25px rgba(255, 138, 61, 0.15);
+}
+
+.contact-info-icon {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  background-color: #FFFFFF;
+  border: 1px solid #FFE4CE;
+  border-radius: 12px;
+  color: #FF8A3D;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-info-text h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 3px;
+}
+
+.contact-info-text a,
+.contact-info-text p {
+  font-size: 14px;
+  color: #4B5563;
+}
+
+.contact-info-text a:hover {
+  color: #FF8A3D;
+}

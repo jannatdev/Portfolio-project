@@ -45,6 +45,17 @@
   .skills-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  /* Contact stacks vertically on tablet/mobile */
+  .contact-inner {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .contact-form-box,
+  .contact-info {
+    width: 100%;
+  }
 }
 
 /* ---- Mobile (768px and below) ---- */
@@ -136,5 +147,9 @@
 
   .skills-grid {
     grid-template-columns: 1fr;
+  }
+
+  .contact-form-box {
+    padding: 25px 18px;
   }
 }
