@@ -152,4 +152,23 @@
   .contact-form-box {
     padding: 25px 18px;
   }
+
+  /* Footer stacks on mobile */
+  .footer-top {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 35px;
+  }
+
+  .footer-logo {
+    justify-content: center;
+  }
+
+  .footer-desc {
+    max-width: 100%;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
 }
