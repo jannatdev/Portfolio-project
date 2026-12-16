@@ -1,0 +1,131 @@
+/* ==========================================
+   RESPONSIVE STYLES
+   ========================================== */
+
+/* ---- Tablet (992px and below) ---- */
+@media (max-width: 992px) {
+
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-left {
+    max-width: 100%;
+  }
+
+  .hero-right {
+    max-width: 480px;
+    width: 100%;
+  }
+
+  .hero-buttons,
+  .hero-social {
+    justify-content: center;
+  }
+
+  .hero-title {
+    font-size: 45px;
+  }
+
+  /* About section stacks vertically */
+  .about-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .about-left,
+  .about-right {
+    max-width: 640px;
+    width: 100%;
+  }
+}
+
+/* ---- Mobile (768px and below) ---- */
+@media (max-width: 768px) {
+
+  /* Show hamburger icon */
+  .menu-icon {
+    display: flex;
+  }
+
+  /* Full width dropdown menu */
+  .nav {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #FFFFFF;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px 20px;
+    box-shadow: 0 10px 20px rgba(17, 24, 39, 0.1);
+    display: none;
+  }
+
+  /* Show menu when checkbox is checked */
+  .menu-toggle:checked ~ .nav {
+    display: flex;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero {
+    padding: 50px 0 80px;
+  }
+
+  /* lighter overlay on stacked layout */
+  .hero::before {
+    background: rgba(255, 249, 243, 0.85);
+  }
+
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .hero-subtitle {
+    font-size: 24px;
+  }
+}
+
+/* ---- Small mobile (576px and below) ---- */
+@media (max-width: 576px) {
+
+  .logo-text {
+    font-size: 16px;
+  }
+
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-subtitle {
+    font-size: 20px;
+  }
+
+  .hero-desc {
+    font-size: 15px;
+  }
+
+  .btn {
+    padding: 10px 22px;
+    font-size: 14px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  /* Personal info becomes one column */
+  .about-info {
+    grid-template-columns: 1fr;
+  }
+
+  .interest-card {
+    min-width: 100%;
+  }
+}
